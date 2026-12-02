@@ -1,21 +1,33 @@
-document.addEventListener("DOMContentLoaded", function () {
 
-    console.log("Welcome to The World of Chess!");
+// NAVIGATION
 
-    // Highlight the current navigation page
+let currentPage = window.location.pathname.split("/").pop();
 
-    const currentPage = window.location.pathname.split("/").pop();
+if (currentPage === "") {
+    currentPage = "index.html";
+}
 
-    const navigationLinks = document.querySelectorAll("nav a");
+let navLinks = document.querySelectorAll("nav a");
 
-    navigationLinks.forEach(function (link) {
-
-        const linkPage = link.getAttribute("href");
-
-        if (linkPage === currentPage) {
-            link.style.color = "#e5c77b";
-        }
-
-    });
-
+navLinks.forEach(function(link) {
+    if (link.getAttribute("href") === currentPage) {
+        link.classList.add("active");
+    }
 });
+
+
+
+let chessForm = document.getElementById("chess-form");
+
+if (chessForm) {
+    chessForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        let name = document.getElementById("name").value;
+
+        document.getElementById("form-message").textContent =
+            "Thank you, " + name + "! Your form was submitted successfully.";
+
+        chessForm.reset();
+    });
+}

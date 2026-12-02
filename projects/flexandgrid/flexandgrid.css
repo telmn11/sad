@@ -87,3 +87,11 @@ footer {
 .link a {
     display: block;
 }
+section{
+    background-color: antiquewhite;
+    color: black;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px black;
+}

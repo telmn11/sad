@@ -1,109 +1,259 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chess Records and Statistics</title>
+    <meta name="description" content="Explore interesting chess facts and statistics.">
+    <title>The World of Chess </title>
     <link rel="stylesheet" href="index.css">
-    <script src="java.js" defer></script>
+    <script src="js/script.js" defer></script>
 </head>
 <body>
 
-<header>
-    <h1>Chess Records and Statistics</h1>
-    <p>Discover famous champions and achievements</p>
-</header>
+    <header>
+        <h1>Chess Statistics</h1>
+        <p>The Numbers Behind the Game</p>
+    </header>
 
-<nav>
-    <a href="index.html">Home</a>
-    <a href="history.html">History</a>
-    <a href="rules.html">Rules</a>
-    <a href="players.html">Players</a>
-    <a href="strategies.html">Strategies</a>
-    <a href="statistics.html">Statistics</a>
-</nav>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="history.html">History</a>
+        <a href="rules.html">Rules</a>
+        <a href="players.html">Players</a>
+        <a href="strategies.html">Strategies</a>
+        <a href="statistics.html">Statistics</a>
+    </nav>
 
-<main>
-    <section>
-        <h2>World Chess Champions</h2>
 
-        <p>
-            Many talented players have made history in international
-            chess. The table below shows several famous open
-            World Chess Champions.
-        </p>
+    <div class="sidebar">
 
-        <div class="table-container">
-            <table>
-                <caption>Famous Open World Chess Champions</caption>
 
-                <thead>
+         <aside>
+            <h2>Crazy Chess Fact</h2>
+
+            <h3>10¹²⁰</h3>
+            <p> There are more chess games than atoms in the universe</p>
+
+            <hr>
+
+            <h2>En Passant</h2>
+            <h3>A secret move not many people know about</h3>
+            <p>A special pawn capture you probably didn't know about</p>
+            <p>Want to learn how it works? Check out my rules page</p>
+
+            <hr>
+
+            <h2> The second book ever printed in English was about chess</h2>
+            <p>The second book published in English was about chess.
+                 The Game and Playe of Chesse was published in the 1470s
+                by the first English printer, 
+                 William Caxton.</p>
+
+            <hr>
+
+            <h2>The longest chess game theoretically possible is 5,949 moves.</h2>
+            <p> Could be long enough to get bored</p>
+
+
+            
+            <hr>
+
+            <p>
+                references: <a href="https://www.chesshouse.com/blogs/education/32-interesting-chess-facts-to-impress-your-friends"> Chess house </a>
+            </p>
+
+
+            
+
+    </aside>
+
+    <main>
+
+        <section class="hero">
+            <h2>Interesting Chess Facts</h2>
+
+            <img src="death.jpg" alt="">
+
+            <p>
+                There are more possible games of chess than total atoms in the observable universe. 
+                In 1950, mathematician Claude Shannon calculated “Shannon’s number,” which sums up to 10^120 possible 40-move chess games.
+                 In comparison, there are 10^80 atoms observable in the universe.
+            </p>
+
+            <p>
+                The game has many possible moves and positions.
+                This makes every chess game different and interesting.
+            </p>
+
+            <p>
+                Reference:
+                <a href="https://artsandculture.google.com/story/10-surprising-facts-about-chess-international-chess-federation-fide/MQWhPesGHzVCIQ?hl=en">Arts and culture</a>
+            </p>
+        </section>
+
+        <section>
+            <h2>Basic Chess Numbers</h2>
+
+            <div class="table-container">
+                <table>
                     <tr>
-                        <th scope="col">Player</th>
-                        <th scope="col">Country</th>
-                        <th scope="col">Championship Period</th>
-                    </tr>
-                </thead>
-
-                <tbody>
-                    <tr>
-                        <td>Wilhelm Steinitz</td>
-                        <td>Austria / United States</td>
-                        <td>1886–1894</td>
+                        <th>Chess Feature</th>
+                        <th>Number</th>
                     </tr>
 
                     <tr>
-                        <td>Garry Kasparov</td>
-                        <td>Soviet Union / Russia</td>
-                        <td>1985–2000</td>
+                        <td>Squares on the board</td>
+                        <td>64</td>
                     </tr>
 
                     <tr>
-                        <td>Viswanathan Anand</td>
-                        <td>India</td>
-                        <td>2007–2013</td>
+                        <td>Rows</td>
+                        <td>8</td>
                     </tr>
 
                     <tr>
-                        <td>Magnus Carlsen</td>
-                        <td>Norway</td>
-                        <td>2013–2023</td>
+                        <td>Columns</td>
+                        <td>8</td>
                     </tr>
 
                     <tr>
-                        <td>Gukesh Dommaraju</td>
-                        <td>India</td>
-                        <td>2024–Present</td>
+                        <td>Pieces for each player at the start</td>
+                        <td>16</td>
                     </tr>
-                </tbody>
 
-                <tfoot>
                     <tr>
-                        <td colspan="3">
-                            Chess history includes many remarkable champions.
-                        </td>
+                        <td>Total pieces at the start</td>
+                        <td>32</td>
                     </tr>
-                </tfoot>
-            </table>
-        </div>
-    </section>
 
-    <section>
-        <h2>Learn More</h2>
+                    <tr>
+                        <td>Types of chess pieces</td>
+                        <td>6</td>
+                    </tr>
+                </table>
+            </div>
 
-        <ul>
-            <li><a href="https://www.fide.com/" target="_blank">FIDE – International Chess Federation</a></li>
-            <li><a href="https://www.britannica.com/topic/chess" target="_blank">Encyclopedia Britannica – Chess</a></li>
-            <li><a href="https://www.chess.com/" target="_blank">Chess.com</a></li>
-            <li><a href="https://lichess.org/" target="_blank">Lichess</a></li>
-            <li><a href="https://worldchess.com/" target="_blank">World Chess</a></li>
-        </ul>
-    </section>
-</main>
+            <p>
+                Reference:
+                <a href="https://www.chess.com/learn-how-to-play-chess"
+                   target="_blank">Chess.com - How to Play Chess</a>
+            </p>
+        </section>
 
-<footer>
-    <p>The World of Chess</p>
-</footer>
+        <section>
+            <h2>Chess Around the World</h2>
+
+            <p>
+                Chess competitions take place internationally.
+                Players from many different countries compete
+                in tournaments and represent their nations.
+            </p>
+
+            <p>
+                FIDE is the international organization that
+                supports and organizes chess around the world.
+                It also maintains official player ratings.
+            </p>
+
+            <p>
+                Learn more:
+                <a href="https://ratings.fide.com/"
+                   target="_blank">FIDE Official Ratings</a>
+            </p>
+        </section>
+        <section>
+            <h2>Chess Survey</h2>
+
+            <form id="chess-form">
+
+                <label for="name">Your Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Your Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="birthday">Your Birthday:</label>
+                <input type="date" id="birthday" name="birthday">
+
+                <label for="experience">How would you describe your chess level?</label>
+                <select id="experience" name="experience" required>
+                    <option value="">Choose your level</option>
+                    <option value="Beginner">Beginner</option>
+                    <option value="Intermediate">Intermediate</option>
+                    <option value="Advanced">Advanced</option>
+                </select>
+
+                <fieldset class="choice-group">
+                    <legend>How did you learn chess?</legend>
+
+                    <label>
+                        <input type="radio" name="learning" value="Family" required>
+                        Family
+                    </label>
+
+                    <label>
+                        <input type="radio" name="learning" value="Friends">
+                        Friends
+                    </label>
+
+                    <label>
+                        <input type="radio" name="learning" value="School">
+                        School
+                    </label>
+
+                    <label>
+                        <input type="radio" name="learning" value="Online">
+                        Online
+                    </label>
+                </fieldset>
+
+                <fieldset class="choice-group">
+                    <legend>What do you like about chess?</legend>
+
+                    <label>
+                        <input type="checkbox" name="interest" value="Strategy">
+                        Strategy
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="interest" value="Competition">
+                        Competition
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="interest" value="Learning">
+                        Learning new things
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="interest" value="Fun">
+                        Having fun
+                    </label>
+                </fieldset>
+
+                <label for="player">Who is your favorite chess player?</label>
+                <input type="text" id="player" name="player">
+
+                <label for="rating">How much do you like chess? (1-10)</label>
+                <input type="number" id="rating" name="rating" min="1" max="10">
+
+                <label for="message">Your Comments:</label>
+                <textarea id="message" name="message" rows="5"></textarea>
+
+                <button type="submit">Submit</button>
+
+                <p id="form-message"></p>
+
+            </form>
+        </section>
+
+
+    </main>
+</div>
+    <footer>
+        <p>&copy; Telmen Munkhchuluun - The World of Chess</p>
+    </footer>
 
 </body>
 </html>
