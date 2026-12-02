@@ -1,5 +1,5 @@
 
-// NAVIGATION
+// AI-generated with help from ChatGPT
 
 let currentPage = window.location.pathname.split("/").pop();
 
@@ -14,8 +14,6 @@ navLinks.forEach(function(link) {
         link.classList.add("active");
     }
 });
-
-
 
 let chessForm = document.getElementById("chess-form");
 
