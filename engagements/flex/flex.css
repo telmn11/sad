@@ -11,6 +11,7 @@ body {
 .parent {
     display: flex;
     flex-wrap: wrap;
+    flex-direction: column;
     gap: 10px;
 }
 
@@ -19,6 +20,9 @@ nav a {
     background-color: black;
     color: white;
     padding: 5px 10px;
+}
+nav a:hover{
+    background-color: red;
 }
 
 nav {
@@ -42,4 +46,13 @@ nav {
     padding: 15px;
     flex: 1 1 200px;
     box-sizing: border-box;
+}
+
+section{ 
+    border-radius: 10px;
+    box-shadow: 0 5px 10px black;
+    background-color: antiquewhite;
+    color: black;
+
+
 }

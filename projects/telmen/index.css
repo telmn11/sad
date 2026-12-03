@@ -74,6 +74,16 @@ main {
     border-radius: 10px;
 }
 
+.horse h2,
+.picture h2 {
+    text-align: center;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
 section {
     background-color: white;
     color: black;
@@ -115,7 +125,7 @@ table {
     width: 100%;
     border-collapse: collapse;
     margin-top: 15px;
-    background-color: rgb(221, 221, 221);
+    background-color: #dddddd;
     color: #222222;
 }
 
@@ -200,12 +210,14 @@ button:hover {
     color: black;
     font-weight: bold;
 }
-.picture img{
+
+.picture img {
     display: block;
     width: 100%;
-    border-radius: 10px;
-    width: 300px;
+    max-width: 300px;
     height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
     margin: auto;
 }
 
@@ -226,6 +238,10 @@ footer {
     text-align: center;
     padding: 20px;
     margin-top: 30px;
+}
+
+.navigation {
+    color: red;
 }
 
 
@@ -262,11 +278,24 @@ footer {
     nav a {
         display: block;
         text-align: center;
-        border: 1px solid #dddddd;
+        border: 1px solid whitesmoke;
         margin: 3px;
     }
 
+    .sidebar {
+    display: flex;
+    flex-direction: column-reverse;
+    margin: 10px;
+    }
+
+    aside {
+    flex: none;
+    }
+
     main {
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
         padding: 10px;
     }
 
