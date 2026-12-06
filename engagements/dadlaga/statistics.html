@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Explore interesting chess facts, numbers, and statistics.">
+<title>Chess Statistics | The World of Chess</title>
+<link rel="stylesheet" href="index.css">
+<script src="js/script.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+<p class="eyebrow">The numbers behind the game</p>
+<h1>Chess Statistics</h1>
+<p class="tagline">A world of possibilities</p>
+</header>
+
+<nav aria-label="Main navigation">
+<a href="index.html">Home</a>
+<a href="history.html">History</a>
+<a href="rules.html">Rules</a>
+<a href="players.html">Players</a>
+<a href="strategies.html">Strategies</a>
+<a href="statistics.html" class="active" aria-current="page">Statistics</a>
+</nav>
+
+<div class="page-layout">
+<main>
+
+<section class="hero">
+<img class="hero-image" src="death.jpg" alt="Artistic scene of an angel playing chess with Death">
+<div class="hero-copy">
+<p class="eyebrow">Numbers beyond imagination</p>
+<h2>Interesting Chess Facts</h2>
+<p>Chess may look simple at first, but the number of possible positions and games is enormous.</p>
+</div>
+<p class="image-credit">Image shared by Greezernaut. <a href="https://www.pinterest.com/pin/874613190138736143/" target="_blank" rel="noopener">Source</a></p>
+</section>
+
+<section>
+<h2>The Number of Possible Games</h2>
+<h3 class="stat-number">10¹²⁰</h3>
+<p>Mathematician Claude Shannon calculated a famous estimate of approximately 10¹²⁰ possible chess games. This estimate is often called Shannon's number.</p>
+<p>For comparison, the observable universe contains approximately 10⁸⁰ atoms.</p>
+<p>Reference: <a href="https://artsandculture.google.com/story/10-surprising-facts-about-chess-international-chess-federation-fide/MQWhPesGHzVCIQ" target="_blank" rel="noopener">Google Arts & Culture – Chess Facts</a></p>
+</section>
+
+<section>
+<h2>Basic Chess Numbers</h2>
+<div class="stat-grid">
+<div class="stat-card"><strong>64</strong><span>Squares on the board</span></div>
+<div class="stat-card"><strong>8</strong><span>Rows</span></div>
+<div class="stat-card"><strong>8</strong><span>Columns</span></div>
+<div class="stat-card"><strong>32</strong><span>Total starting pieces</span></div>
+<div class="stat-card"><strong>16</strong><span>Pieces per player</span></div>
+<div class="stat-card"><strong>6</strong><span>Types of pieces</span></div>
+</div>
+<p>Reference: <a href="https://www.chess.com/learn-how-to-play-chess" target="_blank" rel="noopener">Chess.com – How to Play Chess</a></p>
+</section>
+
+<section>
+<h2>Chess Around the World</h2>
+<p>Chess competitions take place internationally. Players from many different countries compete in tournaments and represent their nations.</p>
+<p>FIDE is the international organization that supports and organizes chess around the world. It also maintains official player ratings.</p>
+<p>Learn more: <a href="https://ratings.fide.com/" target="_blank" rel="noopener">FIDE Official Ratings</a></p>
+</section>
+
+<section>
+<h2>Chess Survey</h2>
+<p>Share a little about your chess experience.</p>
+
+<form id="chess-form">
+<label for="name">Your Name:</label>
+<input type="text" id="name" name="name" required>
+
+<label for="email">Your Email:</label>
+<input type="email" id="email" name="email" required>
+
+<label for="birthday">Your Birthday:</label>
+<input type="date" id="birthday" name="birthday">
+
+<label for="experience">How would you describe your chess level?</label>
+<select id="experience" name="experience" required>
+<option value="">Choose your level</option>
+<option value="Beginner">Beginner</option>
+<option value="Intermediate">Intermediate</option>
+<option value="Advanced">Advanced</option>
+</select>
+
+<fieldset class="choice-group">
+<legend>How did you learn chess?</legend>
+<label><input type="radio" name="learning" value="Family" required> Family</label>
+<label><input type="radio" name="learning" value="Friends"> Friends</label>
+<label><input type="radio" name="learning" value="School"> School</label>
+<label><input type="radio" name="learning" value="Online"> Online</label>
+</fieldset>
+
+<fieldset class="choice-group">
+<legend>What do you like about chess?</legend>
+<label><input type="checkbox" name="interest" value="Strategy"> Strategy</label>
+<label><input type="checkbox" name="interest" value="Competition"> Competition</label>
+<label><input type="checkbox" name="interest" value="Learning"> Learning new things</label>
+<label><input type="checkbox" name="interest" value="Fun"> Having fun</label>
+</fieldset>
+
+<label for="player">Who is your favorite chess player?</label>
+<input type="text" id="player" name="player">
+
+<label for="rating">How much do you like chess? (1–10)</label>
+<input type="number" id="rating" name="rating" min="1" max="10">
+
+<label for="message">Your Comments:</label>
+<textarea id="message" name="message" rows="5"></textarea>
+
+<button type="submit">Submit Survey</button>
+<p id="form-message" aria-live="polite"></p>
+</form>
+<p class="form-note">This demonstration form does not send or store your information on a server.</p>
+</section>
+
+<section class="ai-disclosure">
+<h2>AI Disclosure</h2>
+<p>ChatGPT assisted with the design, layout, and writing improvements of this AI-enhanced version. The original project is preserved separately.</p>
+</section>
+
+</main>
+
+<aside>
+<h2>Chess at a Glance</h2>
+<h3>10¹²⁰</h3>
+<p>Estimated possible chess games.</p>
+<hr>
+<h3>64</h3>
+<p>Squares on a standard board.</p>
+<hr>
+<h3>32</h3>
+<p>Pieces at the beginning.</p>
+<hr>
+<h2>Discover More</h2>
+<p><a href="players.html">Explore famous chess players →</a></p>
+</aside>
+</div>
+
+<footer class="site-footer">
+<p>&copy; Telmen Munkhchuluun · The World of Chess · AI-enhanced version</p>
+</footer>
+</body>
+</html>
